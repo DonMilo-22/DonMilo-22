@@ -62,7 +62,7 @@ Los repositorios con actividad reciente aparecen aquí automáticamente junto co
 ## 📊 Mi actividad en GitHub
 
 <div align="center">
-  <img width="92%" src="./assets/github-activity.svg?v=9bdd3b88" alt="Actividad de GitHub actualizada automáticamente" />
+  <img width="92%" src="./assets/github-activity.svg?v=4d4e200c" alt="Actividad de GitHub actualizada automáticamente" />
 </div>
 
 <br />
