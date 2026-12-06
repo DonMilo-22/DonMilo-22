@@ -46,6 +46,7 @@ Los repositorios con actividad reciente aparecen aquí automáticamente junto co
 
 | Proyecto | Lenguaje | Qué hace |
 |---|---|---|
+| [**CumpleDeNena**](https://github.com/DonMilo-22/CumpleDeNena) | `CSS` | Proyecto reciente de mi portafolio. |
 | [**Atlas-MX**](https://github.com/DonMilo-22/Atlas-MX) | `JavaScript` | A website i created with the help of my tourist friends |
 | [**BaseDeTareas**](https://github.com/DonMilo-22/BaseDeTareas) | `JavaScript` | I created this webpage so i could keep track of my homework assignments and also share it to my classmates so they could use it too |
 | [**Cpp-System-Monitor**](https://github.com/DonMilo-22/Cpp-System-Monitor) | `C++` | Monitor ligero de recursos del sistema escrito en C++. |
@@ -53,7 +54,6 @@ Los repositorios con actividad reciente aparecen aquí automáticamente junto co
 | [**PHP-URL-Shortener**](https://github.com/DonMilo-22/PHP-URL-Shortener) | `PHP` | Acortador de URLs pequeño y funcional con PHP y SQLite. |
 | [**CSharp-Inventory-Manager**](https://github.com/DonMilo-22/CSharp-Inventory-Manager) | `C#` | Gestor de inventario CRUD con persistencia JSON en C#. |
 | [**Java-Password-Vault**](https://github.com/DonMilo-22/Java-Password-Vault) | `Java` | Bóveda local educativa con cifrado AES-GCM hecha en Java. |
-| [**Rust-File-Organizer**](https://github.com/DonMilo-22/Rust-File-Organizer) | `Rust` | Organizador seguro de archivos por categorías escrito en Rust. |
 
 <sub>Actualización automática mediante GitHub Actions.</sub>
 
@@ -62,13 +62,13 @@ Los repositorios con actividad reciente aparecen aquí automáticamente junto co
 ## 📊 Mi actividad en GitHub
 
 <div align="center">
-  <img width="92%" src="./assets/github-activity.svg?v=4d4e200c" alt="Actividad de GitHub actualizada automáticamente" />
+  <img width="92%" src="./assets/github-activity.svg?v=89b4ad9e" alt="Actividad de GitHub actualizada automáticamente" />
 </div>
 
 <br />
 
 <div align="center">
-  <img width="88%" src="./assets/languages.svg?v=4361ed02" alt="Gráfica circular de lenguajes por repositorio" />
+  <img width="88%" src="./assets/languages.svg?v=6f52be78" alt="Gráfica circular de lenguajes por repositorio" />
 </div>
 
 <div align="center">
